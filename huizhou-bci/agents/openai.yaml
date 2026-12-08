@@ -1,0 +1,4 @@
+interface:
+  display_name: "HuizhouBCI"
+  short_description: "按惠州市三院原模板接续填报脑机接口设备采购申请，核对收费依据与同类成交价"
+  default_prompt: "请用 $huizhou-bci 从我提供的清单和交接记录中找出下一件待办设备，按医院模板填写可编辑的 Word 申请单。"
